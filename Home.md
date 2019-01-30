@@ -53,21 +53,37 @@ https://www.instructables.com/id/GESTURE-controlled-Arduino-based-Rover/ 10
 https://www.youtube.com/watch?v=zGZeEcbcP8A 11
 
 **Components.**
-ACCELEROMETER 
+ACCELEROMETER
+ 
+
 COMPARATOR 
+
 ENCODER 
+
 IF TRANSMITTER 
+
 RF RECEIVER 
+
 DECODER
+
 MICROCONTROLLER 
+
 IR SENSOR 
+
 ULTRA SONIC SENSOR
+
 MOTOR DRIVER 
+
 MICRO CONTROLLER
+
 GPS MODULE 
+
 BLUETOOTH MODULE
+
 PROPELLoR
+
 SENSOR
+
 **Accelerometer .**
 
 ![](https://www.vexrobotics.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/2/7/276-2332-analog-accelerometer_1.jpg)
