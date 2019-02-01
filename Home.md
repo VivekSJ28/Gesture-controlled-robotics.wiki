@@ -28,7 +28,7 @@ These decisions are passed to the motor driver IC which triggers the motors in d
  robotics are used in navigation.
 robotics are used in VR (virtual reality)
 
-**Videos links.**
+**Reference links.**
 
 https://www.youtube.com/watch?v=rejZmqRrKMc 1
 
@@ -137,7 +137,7 @@ A motor controller is a device or group of devices that serves to govern in some
 
 **GPS MODULE.**
 
-https://5.imimg.com/data5/IN/JO/MY-7984082/neo-6m-gps-module-500x500.jpg
+![](https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/GPS%20Module/pin%20description.jpg)
 
 A GPS navigation device, GPS receiver, or simply GPS is a device that is capable of receiving information from GPS satellites and then to calculate the device's geographical position. Using suitable software, the device may display the position on a map, and it may offer directions. The Global Positioning System (GPS) is a global navigation satellite system (GNSS) made up of a network of a minimum of 24, but currently 30, satellites placed into orbit by the U.S. Department of Defense.[1]
 
@@ -145,13 +145,13 @@ The GPS was originally developed for use by the United States military, but in t
 
 **IR SENSOR.**
 
-http://www.hobbyandyou.com/content/images/thumbs/0002086_ir-proximity-sensor-for-line-follower.jpeg
+![](https://images-na.ssl-images-amazon.com/images/I/61gbfMxD%2BrL._SX342_.jpg)
 
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
 
 **BLUETOOTH MODULE.**
 
-![](http://www.hobbyandyou.com/content/images/thumbs/0002086_ir-proximity-sensor-for-line-follower.jpeg)
+![](https://5.imimg.com/data5/WE/LC/MY-12329929/hc-05-bluetooth-module-breakout-500x500.jpg)
 
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
 
