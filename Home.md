@@ -114,6 +114,14 @@ NUTS AND BOLTS
 
 RC WHEELS.
 
+MECHANISM OF ELECTRICAL COMPONENTS.
+
+#AUDRINO UNO.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Arduino_Uno_-_R3.jpg/220px-Arduino_Uno_-_R3.jpg)
+
+The Arduino UNO is an open-source microcontroller board based on the Microchip ATmega328P microcontroller and developed by Arduino. The board is equipped with sets of digital and analog input/output (I/O) pins that may be interfaced to various expansion boards (shields) and other circuits.The board has 14 Digital pins, 6 Analog pins, and programmable with the Arduino IDE (Integrated Development Environment) via a type B USB cable. It can be powered by a USB cable or by an external 9 volt battery, though it accepts voltages between 7 and 20 volts. It is also similar to the Arduino Nano and Leonardo. The hardware reference design is distributed under a Creative Commons Attribution Share-Alike 2.5 license and is available on the Arduino website. Layout and production files for some versions of the hardware are also available. "Uno" means one in Italian and was chosen to mark the release of Arduino Software (IDE).The Uno board and version 1.0 of Arduino Software (IDE) were the reference versions of Arduino, now evolved to newer releases.The Uno board is the first in a series of USB Arduino boards, and the reference model for the Arduino platform.The ATmega328 on the Arduino Uno comes preprogrammed with a bootloader that allows uploading new code to it without the use of an external hardware programmer. It communicates using the original STK500 protocol. The Uno also differs from all preceding boards in that it does not use the FTDI USB-to-serial driver chip. Instead, it uses the Atmega16U2 (Atmega8U2 up to version R2) programmed as a USB-to-serial converter.
+
 1.**Accelerometer .**
 
 ![](https://www.vexrobotics.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/2/7/276-2332-analog-accelerometer_1.jpg)
@@ -171,6 +179,33 @@ An infrared sensor is an electronic device, that emits in order to sense some as
 
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
 
+**MECHANISM OF MECHANICAL COMPONENTS.**
+
+ROBOTIC CLAW.
+
+![](http://www.hobbytronics.co.uk/image/cache/data/sparkfun/robotic_claw-500x500.jpg)
+
+A robotic arm is a type of mechanical arm, usually programmable, with similar functions to a human arm; the arm may be the sum total of the mechanism or may be part of a more complex robot. The links of such a manipulator are connected by joints allowing either rotational motion (such as in an articulated robot) or translational (linear) displacement.[1][2] The links of the manipulator can be considered to form a kinematic chain. The terminus of the kinematic chain of the manipulator is called the end effector and it is analogous to the human hand.
+
+1.Acrylic sheet:
+
+![](https://5.imimg.com/data5/RY/QB/MY-58142724/transparent-2mm-pvc-sheet-500x500.jpg)
+
+Cast acrylic sheet is a material with unique physical properties and performance characteristics. It weighs half as much as the finest optical glass, yet is equal to it in clarity and is up to 17 times more impact resistant. Cast acrylic sheet is made in over 250 colors, in thicknesses from .030" to 4.25' and can transmit ultraviolet light or filter it out, as required. Aircraft manufacturers use Cast Acrylic sheet in jets and helicopters. Because of its light and energy transmission properties architects find Cast acrylic sheet ideal for skylights, sun screens, fascia panels and dome structures. Expansion and Contraction: Cast acrylic sheet responds to temperature changes by expanding or contracting at a far greater rate than glass Flexibility: Cast acrylic sheet is much more flexible than glass or many other building materials. When using large sheets for windows, it is important that rabbets or channels be deep enough to provide support against high winds.
+
+2.Tilt brackets:
+
+![](http://www.hobbytronics.co.uk/image/cache/data/sparkfun/pan-tilt-bracket-3-500x500.jpg)
+
+The Pan Tilt Bracket from Syrp allows you to create dynamic 2-axis and 3-axis time-lapse and real-time videos with varied combinations of Genie and Genie Minis. Two individual brackets are included: one to mount a Genie Mini in a vertical orientation onto a second Genie Mini (or Genie), and one to mount your camera. Used together, the two brackets allow you to use the base Genie/Genie Mini to control pan axis, with the vertically oriented Genie Mini controlling the tilt axis. For 3-axis movements, use with brackets in conjunction with a slider-mounted Genie.
+
+3.Glove
+
+![](http://www.keyglove.net/wp-content/uploads/2010/10/sudoglove.jpg)
+
+Various sensor technologies are used to capture physical data such as bending of fingers. Often a motion tracker, such as a magnetic tracking device or inertial tracking device, is attached to capture the global position/rotation data of the glove. These movements are then interpreted by the software that accompanies the glove, so any one movement can mean any number of things. Gestures can then be categorized into useful information, such as to recognize sign language or other symbolic functions. Expensive high-end wired gloves can also provide haptic feedback, which is a simulation of the sense of touch. This allows a wired glove to also be used as an output device. Traditionally, wired gloves have only been available at a huge cost, with the finger bend sensors and the tracking device having to be bought separately.
+
+4.NUTS AND BOLTS 
 
 **SOME OF THE OBSTACLES **
 
