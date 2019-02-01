@@ -17,16 +17,42 @@ Gesture controlled robot works on the principle of accelerometer which records h
 comparator which assigns proper voltage levels to the recorded movements. That information is then transferred to an encoder which makes it ready for RF transmission. On the receiving end, the information is received wirelessly via RF, decoded and then passed onto the microcontroller which takes various decisions based on the received information.
 These decisions are passed to the motor driver IC which triggers the motors in different configurations to make the robot move in a specific direction.
 
+Excisting Solution for need statement 
+
+1.Manually working.
+2.Using rollers.
+3.Use of magnets for diffrent type of mechanism.
+4.
+
+DIY PROJECTS.
+
+1.MOBILE ROBOTICS.
+
+2.SENSOR BASED ROBOTICS.
+
+3.BLUETOOTH ROBOTICS.
+
+4.VOICE CONTROLLED ROBOTICS.
+
+5.GESTURE BASED ROBOTICS.
+
 **Applications of gesture based robotics.**
  
- robots are used in military applications to operate robots
- robots are used in medical applications for the purpose of surgery
- robotics are used in the construction field
- robotics are used in industries to control trolly and lift.
- robotics are used in controlling remotely hand held devices 
- robotics are used in medical field providing artificial arm.
- robotics are used in navigation.
-robotics are used in VR (virtual reality)
+Robots are used in military applications to operate robots
+ 
+Robots are used in medical applications for the purpose of surgery
+ 
+Robotics are used in the construction field
+ 
+Robotics are used in industries to control trolly and lift.
+ 
+Robotics are used in controlling remotely hand held devices 
+ 
+Robotics are used in medical field providing artificial arm.
+ 
+Robotics are used in navigation.
+
+Robotics are used in VR (virtual reality)
 
 **Reference links.**
 
@@ -52,25 +78,21 @@ https://www.instructables.com/id/GESTURE-controlled-Arduino-based-Rover/ 10
 
 https://www.youtube.com/watch?v=zGZeEcbcP8A 11
 
-**Components.**
+**Components .**
+
+ELECTRICAL EQUIPMENTS.
+
+AUDRINO UNO
+
 ACCELEROMETER
  
-
 COMPARATOR 
 
-ENCODER 
-
-IF TRANSMITTER 
+RF TRANSMITTER. 
 
 RF RECEIVER 
 
-DECODER
-
-MICROCONTROLLER 
-
 IR SENSOR 
-
-ULTRA SONIC SENSOR
 
 MOTOR DRIVER 
 
@@ -80,18 +102,26 @@ GPS MODULE
 
 BLUETOOTH MODULE
 
-PROPELLoR
+SUPER SENSOR
 
-SENSOR
+**MECHANICAL COMPONENTS.**
 
-**Accelerometer .**
+ACRYLIC SHEETS
+
+TILT BRACKET
+
+NUTS AND BOLTS
+
+RC WHEELS.
+
+1.**Accelerometer .**
 
 ![](https://www.vexrobotics.com/media/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/2/7/276-2332-analog-accelerometer_1.jpg)
 
 An accelerometer is a device that measures proper acceleration. Proper acceleration, being the acceleration (or rate of change of velocity) of a body in its own instantaneous rest frame, is not the same as coordinate acceleration, being the acceleration in a fixed coordinate system. For example, an accelerometer at rest on the surface of the Earth will measure an acceleration due to Earth's gravity, straight upwards (by definition) of g ≈ 9.81 m/s2. By contrast, accelerometers in free fall (falling toward the center of the Earth at a rate of about 9.81 m/s2) will measure zero.
 An accelerometer measures proper acceleration, which is the acceleration it experiences relative to freefall and is the acceleration felt by people and objects. Put another way, at any point in spacetime the equivalence principle guarantees the existence of a local inertial frame, and an accelerometer measures the acceleration relative to that frame. Such accelerations are popularly denoted g-force; i.e., in comparison to standard gravity.
 
-**Comparator.**
+2.**Comparator.**
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Fensterkomperator.svg/400px-Fensterkomperator.svg.png)
 
@@ -99,15 +129,7 @@ In electronics, a comparator is a device that compares two voltages or currents 
 
 A dedicated voltage comparator chip such as LM339 is designed to interface with a digital logic interface (to a TTL or a CMOS). The output is a binary state often used to interface real world signals to digital circuitry (see analog to digital converter). If there is a fixed voltage source from, for example, a DC adjustable device in the signal path, a comparator is just the equivalent of a cascade of amplifiers. When the voltages are nearly equal, the output voltage will not fall into one of the logic levels, thus analog signals will enter the digital domain with unpredictable results. To make this range as small as possible, the amplifier cascade is high gain. The circuit consists of mainly Bipolar transistors. For very high frequencies, the input impedance of the stages is low. This reduces the saturation of the slow, large P-N junction bipolar transistors that would otherwise lead to long recovery times. Fast small Schottky diodes, like those found in binary logic designs, improve the performance significantly though the performance still lags that of circuits with amplifiers using analog signals. Slew rate has no meaning for these devices.
 
-**Encoder.**
-
-![](http://encoder.com/core/files/encoder/blog/07b6a7d288a3ca619b1f65c33867ac52.jpg)
-![](https://media.rs-online.com/t_large/F7445312-01.jpg)
-
-An encoder is a device, circuit, transducer, software program, algorithm or person that converts information from one format or code to another, for the purpose of standardization, speed or compression.
-Simply put, an encoder is a sensing device that provides feedback. Encoders convert motion to an electrical signal that can be read by some type of control device in a motion control system, such as a counter or PLC. The encoder sends a feedback signal that can be used to determine position, count, speed, or direction.
-
-**Rf transmitter module.**
+3.**Rf transmitter module.**
 
 ![](https://robokits.co.in/bmz_cache/0/0658ba8a93c4809a24e11a259a24ec7d.image.1066x800.jpg)
 
@@ -115,13 +137,7 @@ An RF module (radio frequency module) is a (usually) small electronic device use
 
 An RF transmitter module is a small PCB sub-assembly capable of transmitting a radio wave and modulating that wave to carry data. Transmitter modules are usually implemented alongside a micro controller which will provide data to the module which can be transmitted. RF transmitters are usually subject to regulatory requirements which dictate the maximum allowable transmitter power output, harmonics, and band edge requirements.
 
-**Decoder.**
-
-![](https://image.slidesharecdn.com/pptencodersanddecoders1-151229031706/95/encoders-and-decoders-16-638.jpg?cb=1451359050) 
-
-In digital electronics, a binary decoder is a combinational logic circuit that converts binary information from the n coded inputs to a maximum of 2ⁿ unique outputs. They are used in a wide variety of applications, including data demultiplexing, seven segment displays, and memory address decoding.
-
-**Micro controller .**
+4.**Micro controller .**
 
 ![](https://predictabledesigns.com/IntroMCU/STM32.jpg)
 
@@ -129,13 +145,13 @@ A microcontroller (MCU for microcontroller unit, or UC for μ-controller) is a s
 
 Microcontrollers are used in automatically controlled products and devices, such as automobile engine control systems, implantable medical devices, remote controls, office machines, appliances, power tools, toys and other embedded systems. By reducing the size and cost compared to a design that uses a separate microprocessor, memory, and input/output devices, microcontrollers make it economical to digitally control even more devices and processes. Mixed signal microcontrollers are common, integrating analog components needed to control non-digital electronic systems. In the context of the internet of things, microcontrollers are an economical and popular means of data collection, sensing and actuating the physical world as edge devices.
 
-**Motor driver.**
+5.**Motor driver.**
 
 ![](http://fr.hobbytronics.co.uk/image/cache/data/pololu/drv8833-dual-motor-driver-500x500.jpg)
 
 A motor controller is a device or group of devices that serves to govern in some predetermined manner the performance of an electric motor.[1] A motor controller might include a manual or automatic means for starting and stopping the motor, selecting forward or reverse rotation, selecting and regulating the speed, regulating or limiting the torque, and protecting against overloads and faults.
 
-**GPS MODULE.**
+6.**GPS MODULE.**
 
 ![](https://www.electronicwings.com/public/images/user_images/images/Sensor%20%26%20Modules/GPS%20Module/pin%20description.jpg)
 
@@ -143,13 +159,13 @@ A GPS navigation device, GPS receiver, or simply GPS is a device that is capable
 
 The GPS was originally developed for use by the United States military, but in the 1980s, the United States government allowed the system to be used for civilian purposes. Though the GPS satellite data is free and works anywhere in the world, the GPS device and the associated software must be bought or rented.
 
-**IR SENSOR.**
+7.**IR SENSOR.**
 
 ![](https://images-na.ssl-images-amazon.com/images/I/61gbfMxD%2BrL._SX342_.jpg)
 
 An infrared sensor is an electronic device, that emits in order to sense some aspects of the surroundings. An IR sensor can measure the heat of an object as well as detects the motion.These types of sensors measures only infrared radiation, rather than emitting it that is called as a passive IR sensor.
 
-**BLUETOOTH MODULE.**
+8.**BLUETOOTH MODULE.**
 
 ![](https://5.imimg.com/data5/WE/LC/MY-12329929/hc-05-bluetooth-module-breakout-500x500.jpg)
 
