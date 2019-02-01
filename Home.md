@@ -17,14 +17,15 @@ Gesture controlled robot works on the principle of accelerometer which records h
 comparator which assigns proper voltage levels to the recorded movements. That information is then transferred to an encoder which makes it ready for RF transmission. On the receiving end, the information is received wirelessly via RF, decoded and then passed onto the microcontroller which takes various decisions based on the received information.
 These decisions are passed to the motor driver IC which triggers the motors in different configurations to make the robot move in a specific direction.
 
-Excisting Solution for need statement 
+**Excisting Solution for need statement **
 
 1.Manually working.
-2.Using rollers.
-3.Use of magnets for diffrent type of mechanism.
-4.
 
-DIY PROJECTS.
+2.Using rollers.
+
+3.Use of magnets for diffrent type of mechanism.
+
+**DIY PROJECTS.**
 
 1.MOBILE ROBOTICS.
 
@@ -54,30 +55,6 @@ Robotics are used in navigation.
 
 Robotics are used in VR (virtual reality)
 
-**Reference links.**
-
-https://www.youtube.com/watch?v=rejZmqRrKMc 1
-
-https://www.youtube.com/watch?v=9evF9PnZ3dw 2
-
-diy https://www.instructables.com/id/Gesture-Control-Robot/ 3
-
-diy https://www.skyfilabs.com/workshops/gesture-based-robotics 4
-
-https://www.instructables.com/id/Gesture-Controlled-Robotic-Arm/ 5
- 
-https://www.youtube.com/watch?v=iiUXG7elxWE 6
-
-http://www.project-jarvis.com/dting-worlds-first-gesture-controlled-robot/ 7
-
-https://www.youtube.com/watch?v=_-4Qo0dxLqo 8
-
-https://www.youtube.com/watch?v=JKWuiXcfezQ 9
-
-https://www.instructables.com/id/GESTURE-controlled-Arduino-based-Rover/ 10
-
-https://www.youtube.com/watch?v=zGZeEcbcP8A 11
-
 **Components .**
 
 ELECTRICAL EQUIPMENTS.
@@ -105,6 +82,8 @@ BLUETOOTH MODULE
 SUPER SENSOR
 
 **MECHANICAL COMPONENTS.**
+
+ROBOTIC CLAW
 
 ACRYLIC SHEETS
 
@@ -207,6 +186,9 @@ Various sensor technologies are used to capture physical data such as bending of
 
 4.NUTS AND BOLTS 
 
+![](https://i.ebayimg.com/images/g/pJAAAOSw1JVZ7Tyo/s-l300.jpg)
+
+
 **SOME OF THE OBSTACLES **
 
 
@@ -221,3 +203,33 @@ Various sensor technologies are used to capture physical data such as bending of
 **Applications.**
 
  For gestures to be accepted as a mainstream way to interact with robotics and virtual environments, robotics and virtual environments need to be available. Virtual reality (VR) technology has been advancing strongly for the past several years and is poised to take a big step forward in user adoption by 2020, but until those user adoption numbers are reliable, the demand for gestural systems is relatively low. Using hand movements and other physical gestures to control a two-dimensional screen, for example, would be largely ineffective.
+
+**Reference links.**
+
+https://www.youtube.com/watch?v=rejZmqRrKMc 1
+
+https://www.youtube.com/watch?v=9evF9PnZ3dw 2
+
+diy https://www.instructables.com/id/Gesture-Control-Robot/ 3
+
+diy https://www.skyfilabs.com/workshops/gesture-based-robotics 4
+
+https://www.instructables.com/id/Gesture-Controlled-Robotic-Arm/ 5
+ 
+https://www.youtube.com/watch?v=iiUXG7elxWE 6
+
+http://www.project-jarvis.com/dting-worlds-first-gesture-controlled-robot/ 7
+
+https://www.youtube.com/watch?v=_-4Qo0dxLqo 8
+
+https://www.youtube.com/watch?v=JKWuiXcfezQ 9
+
+https://www.instructables.com/id/GESTURE-controlled-Arduino-based-Rover/ 10
+
+https://www.youtube.com/watch?v=zGZeEcbcP8A 11
+
+NITIN AND NARESH "GESTURE CONTROLLED ROBOT PPT",URL AVAILABLE (http../seminarproject.com/s/hand-gesture control-robot-ppt
+
+NAVNEET KUMAR,NEERAJ PUROHOIT GESTURE CONTROLLED TANK TOY USER GUIDE URL AVAILABLE (http://www.slideshare.net/neeraj18290/wireless-gesture-controlled-tank-toy-transmitter)
+
+BHOSLE PRASAD S,BUNAGE YOGESH B AND SINDHE SWAPNIL.B.HAND GESTURE CONTROLLED ROBOT URL AVAILABLE(http:/www.enginersgarage.com/contribution/accelerometer-hand-gesture-controlled-robot).
